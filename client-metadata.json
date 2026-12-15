@@ -5,11 +5,17 @@
   "application_type": "web",
   "redirect_uris": [
     "https://hnmeckjflomeogkjknlckaiiobnpodbl.chromiumapp.org/",
-    "https://7c81edf57a81e59c6c6068e39a90dbdce3af1d42.extensions.allizom.org/"
+    "https://7c81edf57a81e59c6c6068e39a90dbdce3af1d42.extensions.allizom.org/",
+    "https://kpddpjemjbdebjponeahgdnnahoobhme.chromiumapp.org/"
   ],
   "scope": "atproto repo:app.bsky.feed.post?action=create",
-  "grant_types": ["authorization_code", "refresh_token"],
-  "response_types": ["code"],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
   "token_endpoint_auth_method": "none",
   "dpop_bound_access_tokens": true
 }
